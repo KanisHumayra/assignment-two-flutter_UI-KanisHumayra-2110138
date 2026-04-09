@@ -14,13 +14,13 @@ class CardsPage extends StatelessWidget {
     child: ConstrainedBox(
       constraints: const BoxConstraints(maxWidth: 430),
       child: SingleChildScrollView(
-              padding: const EdgeInsets.fromLTRB(16, 6, 16, 16), // 🔥 FIXED TOP SPACE
+              padding: const EdgeInsets.fromLTRB(16, 6, 16, 16), 
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const AppHeader(),
 
-                  const SizedBox(height: 8), // 🔥 SMALL GAP
+                  const SizedBox(height: 8), 
 
                   const Text(
                     'My Cards',
